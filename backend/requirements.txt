@@ -1,0 +1,8 @@
+cachetools==6.2.6
+fastapi==0.165.0
+httpx==0.28.1
+pydantic==2.14.3
+python-dotenv==1.2.4
+shapely==2.1.2
+starlette==1.10.0
+uvicorn==0.54.0

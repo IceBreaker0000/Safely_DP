@@ -1,0 +1,55 @@
+body {
+    min-height: 100dvh;
+    display: grid;
+    place-items: center;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 1rem;
+    background: #f4f7f6;
+    color: #2d3748;
+    font: 1rem/1.5 system-ui, sans-serif;
+}
+
+.container {
+    box-sizing: border-box;
+    width: min(100%, 32rem);
+    padding: clamp(1.25rem, 5vw, 2.5rem);
+    border-radius: 0.75rem;
+    background: #fff;
+    box-shadow: 0 8px 24px #1a202c12;
+}
+
+h1 {
+    margin: 0 0 1.25rem;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 0.3rem 0 1rem;
+}
+
+input,
+button {
+    padding: 0.6rem 0.75rem;
+    border: 1px solid #64748b;
+    border-radius: 0.4rem;
+    font: inherit;
+}
+
+input {
+    flex: 1 1 10rem;
+    min-width: 0;
+}
+
+button {
+    background: #245f9b;
+    border-color: #245f9b;
+    color: #fff;
+    cursor: pointer;
+}
+
+a {
+    color: #245f9b;
+}

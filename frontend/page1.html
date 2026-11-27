@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Safely.ai</title>
+    <link rel="stylesheet" href="/static/page1.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Safely.ai</h1>
+        <form action="/api/v1/open-meteo/forecast" method="get">
+            <label for="city">City name</label>
+            <div class="controls">
+                <input type="search" id="city" name="city" placeholder="London" required>
+                <button type="submit">Get forecast</button>
+            </div>
+        </form>
+        <a href="/docs">API documentation</a>
+    </main>
+</body>
+</html>
